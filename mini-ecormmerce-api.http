@@ -1,0 +1,6 @@
+@mini_ecormmerce_api_HostAddress = http://localhost:5150
+
+GET {{mini_ecormmerce_api_HostAddress}}/api/Products
+Accept: application/json
+
+###
